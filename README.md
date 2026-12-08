@@ -102,7 +102,7 @@ See the [team-access example](examples/team-access).
 | Name | Source | Version |
 |------|--------|---------|
 | <a name="module_auth"></a> [auth](#module\_auth) | ./modules/auth | n/a |
-| <a name="module_tfe-workspace"></a> [tfe-workspace](#module\_tfe-workspace) | schubergphilis-ep/mcaf-workspace/tfe | ~> 3.0.0 |
+| <a name="module_tfe-workspace"></a> [tfe-workspace](#module\_tfe-workspace) | schubergphilis-ep/mcaf-workspace/tfe | ~> 3.2.0 |
 
 ## Resources
 
