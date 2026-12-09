@@ -4,7 +4,7 @@
 
 module "tfe-workspace" {
   source  = "schubergphilis-ep/mcaf-workspace/tfe"
-  version = "~> 3.0.0"
+  version = "~> 3.2.0"
 
   name                                         = var.name
   agent_pool_id                                = var.execution_mode == "agent" ? var.agent_pool_id : null
@@ -42,6 +42,7 @@ module "tfe-workspace" {
   variable_set_ids                             = var.variable_set_ids
   variable_set_names                           = var.variable_set_names
   working_directory                            = var.working_directory
+  working_directory_without_vcs                = var.working_directory_without_vcs
   workspace_tags                               = var.workspace_tags
 }
 

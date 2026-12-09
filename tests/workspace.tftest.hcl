@@ -206,3 +206,19 @@ run "team_access_unknown_team_requires_team_id" {
 
   expect_failures = [tfe_team_access.default["deployers"]]
 }
+
+# The working directory of a workspace without a VCS repository can be opted in.
+run "working_directory_without_vcs" {
+  command = apply
+
+  variables {
+    authentication                = { enabled = false }
+    working_directory             = "terraform/dev"
+    working_directory_without_vcs = true
+  }
+
+  assert {
+    condition     = output.workspace_id != null
+    error_message = "Expected the workspace to be created."
+  }
+}

@@ -102,7 +102,7 @@ See the [team-access example](examples/team-access).
 | Name | Source | Version |
 |------|--------|---------|
 | <a name="module_auth"></a> [auth](#module\_auth) | ./modules/auth | n/a |
-| <a name="module_tfe-workspace"></a> [tfe-workspace](#module\_tfe-workspace) | schubergphilis-ep/mcaf-workspace/tfe | ~> 3.0.0 |
+| <a name="module_tfe-workspace"></a> [tfe-workspace](#module\_tfe-workspace) | schubergphilis-ep/mcaf-workspace/tfe | ~> 3.2.0 |
 
 ## Resources
 
@@ -155,6 +155,7 @@ See the [team-access example](examples/team-access).
 | <a name="input_variable_set_ids"></a> [variable\_set\_ids](#input\_variable\_set\_ids) | Map of variable set ids to attach to the workspace | `map(string)` | `{}` | no |
 | <a name="input_variable_set_names"></a> [variable\_set\_names](#input\_variable\_set\_names) | Set of variable set names to attach to the workspace | `set(string)` | `[]` | no |
 | <a name="input_working_directory"></a> [working\_directory](#input\_working\_directory) | A relative path that Terraform will execute within | `string` | `"terraform"` | no |
+| <a name="input_working_directory_without_vcs"></a> [working\_directory\_without\_vcs](#input\_working\_directory\_without\_vcs) | By default, `working_directory` is only set on Terraform Cloud workspaces that have a VCS repository connected. If true, it is also set when no VCS repository is connected. CLI-driven runs must then start from a directory whose path ends in `working_directory`; Terraform uploads the directory above it and executes in `working_directory`. | `bool` | `false` | no |
 | <a name="input_workspace_tags"></a> [workspace\_tags](#input\_workspace\_tags) | A map of key value tags for this workspace | `map(string)` | `null` | no |
 
 ## Outputs
